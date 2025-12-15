@@ -143,48 +143,84 @@ export default function Home() {
                   Explore the latest job openings and apply for the best opportunities available today!
                 </p>
               </div>
-              <div className="flex items-center gap-3 w-full bg-white py-4 px-2 rounded-md mb-4">
-                {/* Left Input */}
-                <div className="relative flex-1 mx-w-sm">
-                  <input
-                    type="text"
-                    placeholder="Job Title, Company, or Keywords"
-                    className="w-full pl-10 pr-4 py-3 rounded-lg text-sm text-secondary-black/70 placeholder-secondary-black/50 focus:outline-none focus:bg-white"
-                  />
-                </div>
+              <div className="w-full bg-white p-4 rounded-md mb-4">
+                <div className="flex flex-col md:flex-row items-stretch gap-3">
 
-                {/* Right Select */}
-                <select
-                  className="px-4 py-3 bg-white focus:outline-none"
-                >
-                  <option value="">Job Type</option>
-                  <option value="full-time">Full Time</option>
-                  <option value="part-time">Part Time</option>
-                  <option value="contract">Contract</option>
-                  <option value="remote">Remote</option>
-                </select>
-                <select
-                  className="px-4 py-3 bg-white focus:outline-none"
-                >
-                  <option value="">Select Location</option>
-                  <option value="karachi">Karachi</option>
-                  <option value="lahore">Lahore</option>
-                  <option value="islamabad">Islamabad</option>
-                </select>
-                <button className="relative bg-primary-blue hover:bg-primary-blue/90 text-white pl-8 px-6 py-2 rounded-lg text-sm font-medium transition-colors whitespace-nowrap">
-                  <div className="absolute left-3 top-1/2 transform -translate-y-1/2">
-                    `<svg width="17" height="18" viewBox="0 0 17 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M16.2499 16.2707L13.6565 13.6773" stroke="#737A91" strokeWidth="1.5" strokeMiterlimit="10" strokeLinecap="round" />
-                      <path d="M12.8476 6.81944C12.8428 8.23721 12.3401 9.60824 11.4273 10.6931C10.5145 11.778 9.24967 12.5077 7.85361 12.755C6.45756 13.0022 5.01902 12.7512 3.78919 12.0458C2.55936 11.3403 1.61641 10.2253 1.12498 8.89545C0.633559 7.56556 0.624896 6.1053 1.10051 4.76967C1.57611 3.43405 2.50577 2.30794 3.72714 1.58797C4.94851 0.868 6.38397 0.599947 7.78286 0.830597C9.18175 1.06125 10.4552 1.77595 11.3808 2.84991" stroke="#737A91" strokeWidth="1.5" strokeMiterlimit="10" strokeLinecap="round" />
-                    </svg>`
+                  {/* Search Input */}
+                  <div className="relative flex-1">
+                    <svg
+                      className="absolute left-3 top-1/2 -translate-y-1/2"
+                      width="17"
+                      height="18"
+                      viewBox="0 0 17 18"
+                      fill="none"
+                    >
+                      <path
+                        d="M16.2499 16.2707L13.6565 13.6773"
+                        stroke="#737A91"
+                        strokeWidth="1.5"
+                        strokeLinecap="round"
+                      />
+                      <path
+                        d="M12.8476 6.81944C12.8476 10.0161 10.2561 12.6076 7.05944 12.6076C3.86279 12.6076 1.2713 10.0161 1.2713 6.81944C1.2713 3.62279 3.86279 1.0313 7.05944 1.0313C10.2561 1.0313 12.8476 3.62279 12.8476 6.81944Z"
+                        stroke="#737A91"
+                        strokeWidth="1.5"
+                      />
+                    </svg>
 
+                    <input
+                      type="text"
+                      placeholder="Job Title, Company, or Keywords"
+                      className="w-full pl-10 pr-4 py-3 rounded-lg text-sm bg-primary-blue/5 text-secondary-black/70 placeholder-secondary-black/50 focus:outline-none focus:ring-2 focus:ring-primary-blue focus:bg-white"
+                    />
                   </div>
-                  Search
-                </button>
+
+                  {/* Job Type */}
+                  <select className="w-full md:w-auto px-4 py-3 rounded-lg text-sm bg-primary-blue/5 focus:outline-none focus:ring-2 focus:ring-primary-blue">
+                    <option value="">Job Type</option>
+                    <option value="full-time">Full Time</option>
+                    <option value="part-time">Part Time</option>
+                    <option value="contract">Contract</option>
+                    <option value="remote">Remote</option>
+                  </select>
+
+                  {/* Location */}
+                  <select className="w-full md:w-auto px-4 py-3 rounded-lg text-sm bg-primary-blue/5 focus:outline-none focus:ring-2 focus:ring-primary-blue">
+                    <option value="">Select Location</option>
+                    <option value="karachi">Karachi</option>
+                    <option value="lahore">Lahore</option>
+                    <option value="islamabad">Islamabad</option>
+                  </select>
+
+                  {/* Search Button */}
+                  <button className="flex items-center justify-center gap-2 bg-primary-blue hover:bg-primary-blue/90 text-white px-6 py-3 rounded-lg text-sm font-medium transition-colors w-full md:w-auto">
+                    <svg
+                      width="17"
+                      height="18"
+                      viewBox="0 0 17 18"
+                      fill="none"
+                    >
+                      <path
+                        d="M16.2499 16.2707L13.6565 13.6773"
+                        stroke="white"
+                        strokeWidth="1.5"
+                        strokeLinecap="round"
+                      />
+                      <path
+                        d="M12.8476 6.81944C12.8476 10.0161 10.2561 12.6076 7.05944 12.6076C3.86279 12.6076 1.2713 10.0161 1.2713 6.81944C1.2713 3.62279 3.86279 1.0313 7.05944 1.0313C10.2561 1.0313 12.8476 3.62279 12.8476 6.81944Z"
+                        stroke="white"
+                        strokeWidth="1.5"
+                      />
+                    </svg>
+                    Search
+                  </button>
+
+                </div>
               </div>
 
+
               {/* Similar Tags */}
-              <div className="flex items-center gap-3 mb-8">
+              <div className="flex items-center gap-3 mb-8 flex-wrap">
                 <span className="text-sm text-secondary-black/80">Similar:</span>
                 <div className="flex items-center gap-2">
                   <span className="px-3 py-1.5 text-secondary-black/50 text-sm font-medium border border-secondary-black/20 rounded-md">
@@ -222,11 +258,11 @@ export default function Home() {
                     See Recommended Jobs
                   </button>
                 </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 2xl:grid-cols-5 gap-4">
-                    {Jobs2.map((job, index) => (
-                      <JobCard key={`recommended-${index}`} {...job} />
-                    ))}
-                  </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 2xl:grid-cols-5 gap-4">
+                  {Jobs2.map((job, index) => (
+                    <JobCard key={`recommended-${index}`} {...job} />
+                  ))}
+                </div>
               </div>
 
               {/* Latest Jobs */}
@@ -237,10 +273,10 @@ export default function Home() {
                     See Latest Jobs
                   </button>
                 </div>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 2xl:grid-cols-5 gap-4">
-                    {Jobs2.map((job, index) => (
-                      <JobCard key={`latest-${index}`} {...job} />
-                    ))}
+                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 2xl:grid-cols-5 gap-4">
+                  {Jobs2.map((job, index) => (
+                    <JobCard key={`latest-${index}`} {...job} />
+                  ))}
                 </div>
               </div>
             </div>

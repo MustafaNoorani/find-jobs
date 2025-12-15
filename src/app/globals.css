@@ -20,4 +20,5 @@ body {
   font-family: var(--font-neue-haas), sans-serif;
   color: var(--primary-blue);
   color: var(--secondary-black);
+  overflow-x: hidden;
 }
